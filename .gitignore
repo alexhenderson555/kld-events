@@ -1,0 +1,34 @@
+# secrets & local state
+.env
+*.session
+*.session-journal
+events.db
+export/
+media/
+sources.json
+discovered_sources.json
+venues.json
+
+__pycache__/
+*.pyc
+
+# one-off ops output / local scratch
+scratch/
+.env.*
+!.env.example
+
+.env*
+!.env.example
+*.session*
+*.db*
+*.sqlite*
+cookies.txt
+node_modules/
+.next/
+.venv/
+__pycache__/
+*.log
+sources.json
+venues.json
+media/
+*.session*
